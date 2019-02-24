@@ -6,4 +6,4 @@ Our roadmap cover the following themes:
 * allow for richer control over test execution.
 * extend the assertion capabilities to allow encoding richer assertions with cleared error messages.
 
-More details are provided in our sprintly [iteration plans](../iteration-plans). Please follow along and let us know what you think!
+More details are provided in our sprintly [iteration plans](../Iteration-Plans). Please follow along and let us know what you think!
