@@ -2,8 +2,8 @@ MSTestEx intends to imcrementally extend the MSTest V2 Test Framework. We typica
 
 # Themes
 Our roadmap cover the following themes:
-* allow for richer annotations for test metadata.
-* allow for richer control over test execution.
-* extend the assertion capabilities to allow encoding richer assertions with cleared error messages.
+* allow for **richer annotations for test metadata**.
+* allow for **richer control over test execution**.
+* extend the assertion capabilities to allow encoding **richer assertions with cleared error messages**.
 
 More details are provided in our sprintly [iteration plans](../wiki/Iteration-Plans). Please follow along and let us know what you think!
