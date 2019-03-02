@@ -1,4 +1,4 @@
-## February 2019
+## February 2019 - v1.0.2
 ### Attribute Extensions
  - [x] [AuthorAttribute](https://github.com/pvlakshm/MSTestEx/blob/master/docs/AttributeEx/AuthorAttribute.md)
  - [x] [BugAttribute](https://github.com/pvlakshm/MSTestEx/blob/master/docs/AttributeEx/BugAttribute.md)
