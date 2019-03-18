@@ -8,6 +8,6 @@
 ### TestMethod Extensions
  - [x] [TestMethodExAttribute](https://github.com/pvlakshm/MSTestEx/blob/master/docs/TestMethodEx/TestMethodExAttribute.md)
 
-# April 2019 - vNext
+# April 2019 - vNext (v1.0.3-preview on NuGet)
 ### Attribute Extensions
  - [x] [RepeatAttribute](https://github.com/pvlakshm/MSTestEx/blob/master/docs/AttributeEx/RepeatAttribute.md)
