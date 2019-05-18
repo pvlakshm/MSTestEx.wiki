@@ -11,3 +11,7 @@
 # April 2019 - vNext (v1.0.3-preview on NuGet)
 ### Attribute Extensions
  - [x] [RepeatAttribute](https://github.com/pvlakshm/MSTestEx/blob/master/docs/AttributeEx/RepeatAttribute.md)
+
+# May 2019 - v1.0.4
+### Attribute Extensions
+ - [x] [RandomAttribute](https://github.com/pvlakshm/MSTestEx/blob/master/docs/AttributeEx/RandomAttribute.md)
